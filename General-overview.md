@@ -10,4 +10,4 @@ We can also explain some rules of thumb which have been taken into account for t
 * There have also been declared versions of each function/operator acting on constant instances of the class. This is so that actions can be performed regularly when the class is passed by reference as constant inside of a function.
 
 ### Individual classes
-Below is provided a list of the different classes/routines implemented in the libraries. Particular information over each implementation can be found in each individual page.
+Below is provided a list of the different classes/routines implemented in the libraries. Particular information over each implementation can be found in each individual page. Each page is broken down to collections of functions which share a conceptual meaning inside the class. This partition follows the one shown in figure ... 
