@@ -1,4 +1,4 @@
-### Objective and rules for the classes
+### Relations and rules for the classes
 This page aims to provide an exhaustive list of all the classes and their relations, as well as to serve as an introduction for each individual class. Next is shown a diagram of the whole set of classes. Arrows between them mean a certain sort of relation among classes, whether it is direct dependence or action of a class over another one.
 
 %%% Introduce picture with mermaid
