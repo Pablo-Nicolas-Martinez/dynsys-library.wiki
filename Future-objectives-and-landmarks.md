@@ -7,4 +7,5 @@ This project is far from finished, as there is a lot of work to be done. The obj
 
 ### Possible changes
 * The grid class is completely independent of the vector class, even though they share the very fundamental properties. In the end, a grid can be understood as a vector of points. This property could be used to define the grid class as an inherited class from the vector class.
-* The library could be rebased entirely using the C++ standard library for the vector class. Following the last scheme, only the dynamical system class would be independent of the vector and grid classes, although it would act on them by means of Runge-Kutta methods and numerical integrators.
+* The library could be rebased entirely using the C++ standard library for the array class. We choose to base the code on arrays instead of vectors because the idea is that both grids and vectors will have a known length in compile time. Following the last scheme, only the dynamical system class would be independent of the vector and grid classes, although it would act on them by means of Runge-Kutta methods and numerical integrators.
+* Most methods and algebraic actions should not be implemented in the headers of the class, but actually as independent methods on separate code. A change in class style would be recommended in the future, but is not completely necessary at the moment.
